@@ -1,0 +1,36 @@
+body {background-color: #EB70BA;}
+
+.h1{
+     font size: 7 ;
+     font-family: "Bernard MT Condensed" ;
+     background-color: black ;
+     float: center ;
+}
+
+.caja1 {
+	background-color: #DF2093;
+	width:444px ;
+	height:444px ;
+	float: left;
+}
+
+.caja2 {
+    background-color: #C9EAAE ;
+    width:444px ;
+    height:444px ;
+    float:left;
+}
+
+.caja3 {
+    background-color: #670F43;
+    width:444px ;
+    height:444px ;
+    float: left;
+}
+
+.caja4 {
+    background-color:#FAA18F;
+    width:444px ;
+    height:444px ;
+    float: right;
+}
